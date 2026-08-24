@@ -33,7 +33,7 @@ Always check the `[MODES: data, ...]` marker in a doc before applying it.
 Typical setup:
 
 ```tsx
-import { createBrowserRouter, RouterProvider } from "react-router";
+import { createBrowserRouter, RouterProvider } from "ai-resume-analyzer-router";
 
 const router = createBrowserRouter([
   {
